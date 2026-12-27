@@ -1,0 +1,26 @@
+id,difficulty,question,expected
+1,easy,What are the minimum credits required to earn the B.Tech. AI and Data Science degree?,162
+2,easy,Which institution published this syllabus?,Bannari Amman Institute of Technology
+3,easy,What is the course code for Linear Algebra and Calculus?,26MA101
+4,easy,How many credits is Engineering Physics (26PH102)?,3
+5,easy,What is the course code for Problem Solving using C?,26GE005
+6,easy,How many credits is Communicative English (26HS001)?,2
+7,easy,What is the course code for Digital Computer Electronics?,26GE004
+8,easy,How many credits is Python Programming (26GE007)?,3
+9,easy,What is the total marks for each course in the curriculum?,100
+10,easy,Which semester includes Project Work II / Internship Project / Startup Product?,VIII Semester
+11,hard,What are the three Programme Educational Objectives (PEOs) in short?,Proficient engineering professionals; higher studies/research/innovation; communication/ethics/teamwork
+12,hard,What is the CIA vs SEE mark split for C Programming Laboratory (26GE006)?,CIA 60 and SEE 40
+13,hard,Which NPTEL course is listed under Self-Learning Activity for Discrete/Linear Algebra in 26MA101?,Linear Algebra (noc25_ma114)
+14,hard,Which semester includes Standards in Artificial Intelligence and Data Science?,V Semester
+15,hard,What is the credits and hours/week total for Semester III?,23 credits and 27 hours/week
+16,hard,What are the two Programme Specific Outcomes (PSOs)?,PSO1 AI algorithms/tools for real-world problems; PSO2 analytical tools on massive datasets
+17,hard,Which textbook is listed first for Engineering Physics (26PH102)?,Halliday & Resnick Fundamentals of Physics
+18,hard,What is the CIA vs SEE split for Differential Equations and Transforms (26MA201)?,CIA 40 and SEE 60
+19,hard,Which semester has Responsible and Secure AI and Generative AI?,VII Semester
+20,hard,What are the three modules/topics in 26HS004 Professional Communication?,Effective Communication; Formal and Technical Expression; Career Competencies
+21,unanswerable,What is the hostel mess fee for second-year students?,Not found in the document
+22,unanswerable,What is the minimum CGPA required to sit for campus placements?,Not found in the document
+23,unanswerable,Who is the current Head of Department for AI and Data Science?,Not found in the document
+24,unanswerable,What is the bus route number from Erode to the campus?,Not found in the document
+25,unanswerable,What is the attendance shortage fine per semester?,Not found in the document
