@@ -16,7 +16,7 @@ A lightweight, **100% local Retrieval-Augmented Generation (RAG)** Q&A pipeline 
 - `eval.py` — Automated benchmark runner logging answers, retrieved pages, latency, and peak Python RAM
 - `results_baseline.csv` — Baseline run (`TOP_K=3`, `CHUNK_SIZE=700`, `CHUNK_OVERLAP=100`)
 - `results_experiment_topk5.csv` — Experiment run (`TOP_K=5`)
-- `universities_25.csv` — Scoring matrix of 25 Indian private/deemed universities for an AI-enabled campus
+- `universities_25_filled.csv` — Scoring matrix of 25 Indian private/deemed universities for an AI-enabled campus
 
 ## Setup (< 10 Minutes)
 
