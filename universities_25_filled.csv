@@ -4,23 +4,23 @@ Rank,University,State/City,AI_Tech_Readiness_1_5,Research_Labs_1_5,Student_Scale
 3,IIIT Hyderabad,"Hyderabad, Telangana",5,5,3,5,18,Deep AI/ML research labs and strong startup/industry collaborations,"Top pick: premier AI research ecosystem where faculty and labs value local, privacy-preserving models for unpublished research and datasets."
 4,Amrita Vishwa Vidyapeetham,"Coimbatore, Tamil Nadu",4,5,4,4,17,Multi-campus university with AI/cybersecurity research centers,"Top pick: strong research and cybersecurity focus aligns well with on-device, privacy-first AI deployments across multiple campuses."
 5,Manipal Academy of Higher Education (MAHE),"Manipal, Karnataka",4,4,5,4,17,Large residential campus with strong engineering and interdisciplinary reach,"Top pick: large interdisciplinary student body (engineering, health, management) benefits from unified campus Q&A with strict data privacy."
-6,SRM Institute of Science and Technology,"Chennai, Tamil Nadu",4,4,5,4,17,"High student intake, strong computing departments, active corporate ties",
-7,PES University,"Bengaluru, Karnataka",4,4,4,4,16,"Bengaluru tech hub location, strong CS/AI curriculum and placements",
-8,Thapar Institute of Engineering & Technology,"Patiala, Punjab",4,4,4,4,16,Established engineering institute with active industry-sponsored labs,
-9,Chandigarh University,"Mohali, Punjab",4,3,5,4,16,Very large student base and fast-growing engineering/computing programs,
-10,Kalinga Institute of Industrial Technology (KIIT),"Bhubaneswar, Odisha",3,4,5,4,16,Large multi-disciplinary university with established placement network,
-11,Shiv Nadar Institution of Eminence,"Greater Noida, Uttar Pradesh",4,4,3,4,15,Research-led university with modern computing infrastructure,
-12,RV University / RVCE ecosystem,"Bengaluru, Karnataka",4,3,4,4,15,Strong engineering reputation and deep Bengaluru industry proximity,
-13,Amity University,"Noida, Uttar Pradesh",3,3,5,4,15,Large multi-campus footprint with dedicated AI/IT institutes,
-14,Lovely Professional University (LPU),"Phagwara, Punjab",3,3,5,4,15,Massive residential campus scale with broad technical degree offerings,
-15,Bennett University,"Greater Noida, Uttar Pradesh",4,3,3,4,14,Dedicated AI/CS focus with modern campus tech infrastructure,
-16,Siksha 'O' Anusandhan (SOA),"Bhubaneswar, Odisha",3,4,4,3,14,Strong engineering and healthcare programs with growing research profile,
-17,Christ University,"Bengaluru, Karnataka",3,3,5,3,14,Large urban campus with expanding data science and CS programs,
-18,Nirma University,"Ahmedabad, Gujarat",3,3,4,4,14,Well-regarded engineering and management programs in Gujarat,
-19,Symbiosis International University,"Pune, Maharashtra",3,3,4,4,14,Multi-disciplinary university with strong management and tech institutes,
-20,BML Munjal University,"Gurugram, Haryana",3,3,3,4,13,Industry-backed engineering and management programs in NCR,
-21,Jain (Deemed-to-be University),"Bengaluru, Karnataka",3,3,4,3,13,Urban Bengaluru presence with growing engineering and analytics tracks,
-22,UPES,"Dehradun, Uttarakhand",3,3,4,3,13,Specialized school of computer science and applied engineering tracks,
-23,Plaksha University / Krea University,Mohali / Sri City,4,3,2,3,12,New-age tech/interdisciplinary focus with smaller cohort sizes,
-24,Ashoka University,"Sonipat, Haryana",3,4,2,3,12,Strong research culture and growing computer science/data science faculty,
-25,Woxsen University,"Hyderabad, Telangana",3,3,3,3,12,Emerging private university with AI/analytics labs and business focus,
+6,SRM Institute of Science and Technology,"Chennai, Tamil Nadu",4,4,5,4,17,"High student intake, strong computing departments, active corporate ties","Tied on total score with #5 MAHE (17/20), but outside top 5 on tie-break/editorial cut; large intake suits local syllabus RAG once rolled out."
+7,PES University,"Bengaluru, Karnataka",4,4,4,4,16,"Bengaluru tech hub location, strong CS/AI curriculum and placements","Strong Bengaluru CS/AI readiness (4/5) and placements (4/5), just behind top 5 on total score (16/20); good pilot fit for local RAG."
+8,Thapar Institute of Engineering & Technology,"Patiala, Punjab",4,4,4,4,16,Established engineering institute with active industry-sponsored labs,Balanced 4/5 scores across all four pillars (16/20); solid lab-backed candidate for offline academic assistants.
+9,Chandigarh University,"Mohali, Punjab",4,3,5,4,16,Very large student base and fast-growing engineering/computing programs,"High student scale (5/5) and AI readiness (4/5), but lower research labs (3/5) keep it at 16/20 outside the top 5."
+10,Kalinga Institute of Industrial Technology (KIIT),"Bhubaneswar, Odisha",3,4,5,4,16,Large multi-disciplinary university with established placement network,"Large student base (5/5) and placements (4/5), with moderate AI readiness (3/5) placing it at 16/20."
+11,Shiv Nadar Institution of Eminence,"Greater Noida, Uttar Pradesh",4,4,3,4,15,Research-led university with modern computing infrastructure,"Research-led profile (4/5 labs, 4/5 AI) at 15/20; smaller student scale (3/5) limits campus-wide volume relative to top 5."
+12,RV University / RVCE ecosystem,"Bengaluru, Karnataka",4,3,4,4,15,Strong engineering reputation and deep Bengaluru industry proximity,"Strong Bengaluru industry ties (4/5) and AI readiness (4/5), but research labs (3/5) place it at 15/20."
+13,Amity University,"Noida, Uttar Pradesh",3,3,5,4,15,Large multi-campus footprint with dedicated AI/IT institutes,"High student scale (5/5) and placement ties (4/5), while AI readiness (3/5) and labs (3/5) hold it at 15/20."
+14,Lovely Professional University (LPU),"Phagwara, Punjab",3,3,5,4,15,Massive residential campus scale with broad technical degree offerings,"Massive scale (5/5) and solid placement ties (4/5), but 3/5 AI readiness and research labs keep it at 15/20."
+15,Bennett University,"Greater Noida, Uttar Pradesh",4,3,3,4,14,Dedicated AI/CS focus with modern campus tech infrastructure,"Solid AI readiness (4/5) and placements (4/5), but smaller scale (3/5) and labs (3/5) put it at 14/20."
+16,Siksha 'O' Anusandhan (SOA),"Bhubaneswar, Odisha",3,4,4,3,14,Strong engineering and healthcare programs with growing research profile,"Respectable research labs (4/5) at 14/20, with 3/5 scores across AI readiness, scale, and placements."
+17,Christ University,"Bengaluru, Karnataka",3,3,5,3,14,Large urban campus with expanding data science and CS programs,"Large urban student scale (5/5) at 14/20, though 3/5 across AI readiness, labs, and placements trails top 5."
+18,Nirma University,"Ahmedabad, Gujarat",3,3,4,4,14,Well-regarded engineering and management programs in Gujarat,Consistent 3-4/5 scores (14/20) with regional reach; lower AI readiness (3/5) than top-tier picks.
+19,Symbiosis International University,"Pune, Maharashtra",3,3,4,4,14,Multi-disciplinary university with strong management and tech institutes,"Multi-disciplinary footprint with placement ties (4/5) at 14/20, but narrower AI/lab depth (3/5)."
+20,BML Munjal University,"Gurugram, Haryana",3,3,3,4,13,Industry-backed engineering and management programs in NCR,Industry-backed placement ties (4/5) at 13/20; smaller scale (3/5) and moderate AI/lab scores (3/5).
+21,Jain (Deemed-to-be University),"Bengaluru, Karnataka",3,3,4,3,13,Urban Bengaluru presence with growing engineering and analytics tracks,"Bengaluru presence and 4/5 scale at 13/20, but softer placement ties (3/5) and AI/lab depth (3/5)."
+22,UPES,"Dehradun, Uttarakhand",3,3,4,3,13,Specialized school of computer science and applied engineering tracks,"Applied CS tracks and 4/5 scale at 13/20, with 3/5 across AI readiness, labs, and placements."
+23,Plaksha University / Krea University,Mohali / Sri City,4,3,2,3,12,New-age tech/interdisciplinary focus with smaller cohort sizes,"High AI readiness (4/5) for a newer model, but small cohort scale (2/5) and 12/20 total rank it lower here."
+24,Ashoka University,"Sonipat, Haryana",3,4,2,3,12,Strong research culture and growing computer science/data science faculty,"Strong research labs (4/5) at 12/20, but smaller student scale (2/5) and 3/5 AI/placement scores limit fit."
+25,Woxsen University,"Hyderabad, Telangana",3,3,3,3,12,Emerging private university with AI/analytics labs and business focus,"Emerging AI/analytics focus with uniform 3/5 scores (12/20), placing it in the lower tier of this rubric."
